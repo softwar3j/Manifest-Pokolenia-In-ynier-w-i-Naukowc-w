@@ -9,8 +9,9 @@ Jesteśmy pokoleniem świetnie wykształconych Polek i Polaków – inżynierów
 Budujemy technologie, które napędzają światową gospodarkę i naukę.  
 
 Widzimy jednak, że ci, którzy kierują naszym państwem, **pozostają poza obowiązkami, którym podlega zwykły obywatel**.  
-Politycy i ich synowie nie odbywają służby wojskowej, nie uczestniczą w kwalifikacjach, a często korzystają ze „znajomości”, aby uniknąć realnych wyzwań.  
+Politycy nie odbywają służby wojskowej, nie uczestniczą w kwalifikacjach, a często korzystają ze „znajomości”, aby uniknąć realnych wyzwań.  
 To jest przejaw **podwójnych standardów** – państwo wymaga od obywateli lojalności i poświęceń, ale zwalnia z nich własne elity.
+Czy synowie polityków podlegają służbie wojskowej - czy dysponujemy takimi danymi?
 
 ---
 
