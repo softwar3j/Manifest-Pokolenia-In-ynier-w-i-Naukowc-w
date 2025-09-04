@@ -9,9 +9,11 @@ Jesteśmy pokoleniem świetnie wykształconych Polek i Polaków – inżynierów
 Budujemy technologie, które napędzają światową gospodarkę i naukę.  
 
 Widzimy jednak, że ci, którzy kierują naszym państwem, **pozostają poza obowiązkami, którym podlega zwykły obywatel**.  
-Politycy nie odbywają służby wojskowej, nie uczestniczą w kwalifikacjach, a często korzystają ze „znajomości”, aby uniknąć realnych wyzwań.  
-To jest przejaw **podwójnych standardów** – państwo wymaga od obywateli lojalności i poświęceń, ale zwalnia z nich własne elity.
-Czy synowie polityków podlegają służbie wojskowej - czy dysponujemy takimi danymi?
+Pytamy więc wprost:  
+- Czy **synowie polityków** podlegają obowiązkowi kwalifikacji wojskowej i rekrutacji jak wszyscy inni obywatele?  
+- Jeśli tak – czy można to **zweryfikować w sposób transparentny**?  
+
+Brak jasnej odpowiedzi na te pytania rodzi podejrzenie, że **elity polityczne korzystają z przywilejów**, które zwalniają ich rodziny z odpowiedzialności, jaką nakłada państwo na resztę obywateli.
 
 ---
 
@@ -28,19 +30,22 @@ Czy synowie polityków podlegają służbie wojskowej - czy dysponujemy takimi d
    - podstaw inżynierii i technologii obronnych,  
    - systemów wywiadowczych i kontrwywiadowczych.  
 
-3. **Transparentność i równość wobec prawa** – obywatele muszą mieć pewność, że rządzący **dzielą te same obowiązki** co reszta społeczeństwa.
+3. **Transparentność i równość wobec prawa** – obywatele muszą mieć pewność, że rządzący **dzielą te same obowiązki** co reszta społeczeństwa.  
+   - Publiczny rejestr odbycia służby wojskowej przez posłów, ministrów i ich dzieci.  
+   - Jawne informacje o przebiegu rekrutacji i jednostkach, do których trafiają.
 
 ---
 
 ## Dlaczego?
 
-### Przykład Izraela
+### Przykład Izraela – AMAN i Unit 8200
 
-W Izraelu obowiązek służby wojskowej obejmuje wszystkich obywateli.  
-Premierzy i ministrowie mają **realne doświadczenie wojskowe** – wielu z nich służyło w jednostkach wywiadu wojskowego (AMAN) czy w elitarnych oddziałach specjalnych.  
+Izrael ma jedną z najskuteczniejszych struktur wywiadowczych na świecie. **AMAN (Agaf HaModi’in)** to główny wywiad wojskowy, nadrzędny wobec służb takich jak Mossad czy Shin Bet.  
+> Link do dyskusji o roli AMAN: [C-SPAN: Historia izraelskiego wywiadu](https://www.youtube.com/watch?v=6ut5TzBdmFk)  
 
-- Dzięki temu rozumieją kwestie bezpieczeństwa państwa z praktyki, a nie z lektur w gabinetach.  
-- Wielu izraelskich liderów połączyło służbę wojskową z edukacją w najlepszych uczelniach świata (np. MIT), co czyni ich **kompetentnymi i odpornymi liderami**.  
+W ramach AMAN działa legendarna jednostka **Unit 8200**, specjalizująca się w wywiadzie elektronicznym i cyberobronie.  
+- Absolwenci tej jednostki trafiają później do największych firm technologicznych świata – Google, Microsoft, Amazon, Intel.  
+- Często wracają do polityki, wnosząc ze sobą **praktyczne doświadczenie wojskowe, kompetencje technologiczne i odporność na kryzysy**.  
 
 ### Polska rzeczywistość
 
@@ -48,6 +53,9 @@ W Polsce:
 - politycy to w większości humaniści, którzy **nigdy nie dowodzili zespołami w realnych sytuacjach kryzysowych**,  
 - nie mają doświadczenia ani w wojsku, ani w służbach specjalnych (SWW, SKW, wojska cyberobrony),  
 - wielu z nich nie prowadziło żadnej działalności w biznesie ani innowacjach – a jednak to oni decydują o budżecie MON i bezpieczeństwie państwa.  
+
+Efekt?  
+Zamiast elit opartych na wiedzy i praktyce, mamy klasę polityczną zbudowaną na prawnikach z kancelarii i działaczach partyjnych bez żadnego doświadczenia w obronności.
 
 ---
 
